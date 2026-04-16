@@ -28,7 +28,7 @@ def exe(tmp_path_factory):
 def lldb(request, exe):
     preamble = [
         "command script import lldb_qt_formatters",
-        "breakpoint set --file main.cpp --line 14",
+        "breakpoint set --file main.cpp --line 125",
         "run"
     ]
     marker = request.node.get_closest_marker("lldb_script")
